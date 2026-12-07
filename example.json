@@ -1,0 +1,53 @@
+{
+  "request": {
+    "source": "id,amount,active\n001,12.50,true\n002,unknown,false\n003,,yes\n004,7.25,no",
+    "delimiter": "auto"
+  },
+  "result": {
+    "summary": {
+      "row_count": 4,
+      "column_count": 3,
+      "ragged_row_count": 0,
+      "duplicate_header_count": 0,
+      "mixed_type_column_count": 1,
+      "empty_cell_count": 1,
+      "bom_present": false
+    },
+    "delimiter": ",",
+    "duplicate_headers": [],
+    "ragged_rows": [],
+    "columns": [
+      {
+        "index": 0,
+        "header": "id",
+        "nonempty_count": 4,
+        "empty_count": 0,
+        "types": [
+          "integer"
+        ],
+        "mixed_types": false
+      },
+      {
+        "index": 1,
+        "header": "amount",
+        "nonempty_count": 3,
+        "empty_count": 1,
+        "types": [
+          "decimal",
+          "text"
+        ],
+        "mixed_types": true
+      },
+      {
+        "index": 2,
+        "header": "active",
+        "nonempty_count": 4,
+        "empty_count": 0,
+        "types": [
+          "boolean"
+        ],
+        "mixed_types": false
+      }
+    ]
+  }
+}
